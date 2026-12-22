@@ -3,6 +3,7 @@ Perlu Windows 10 atau 11, dan browser Chrome atau Edge. Sekitar 5 menit.
 ## Siapkan layanan terjemahan (pilih satu)
 
 - **Kode aktivasi**: 10 huruf dan angka dari kami. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer.
+- **Key relay**: key yang kami kirim. Alamat dan model sudah terisi di aplikasi, cukup isi key. Jangan berikan ke orang lain.
 - **API key Gemini sendiri**: buka [aistudio.google.com/apikey](https://aistudio.google.com/apikey), masuk dengan akun Google, klik "Create API key", lalu salin. Jangan berikan ke orang lain.
 
 ## Langkah 1: Unduh dan ekstrak
@@ -44,7 +45,7 @@ Kalau muncul ikon hijau 「译」 dan tombol di kanan bawahnya biru, berarti sud
 Halaman pengaturan terbuka otomatis. Kalau tidak, klik ikon puzzle di kanan atas browser, lalu "Penerjemah Chat" (atau 「聊天翻译助手」).
 
 1. **Bahasa saya**: pilih Bahasa Indonesia.
-2. **Layanan terjemahan**: isi kode 10 karakter, atau pilih "API key Gemini (Google) milik sendiri" lalu tempel key Anda.
+2. **Layanan terjemahan**: isi kode 10 karakter, atau pilih "API key Gemini (Google) milik sendiri" lalu tempel key Anda. Untuk key relay dari kami, pilih "Key relay (alamat dan model sudah terisi)" dan cukup isi key.
 3. Klik "Simpan dan tes". Kalau muncul tulisan hijau "Siap dipakai", sudah beres.
 
 ![Halaman pengaturan](win-options-id.png)
@@ -97,7 +98,7 @@ Klik "Hapus" di halaman ekstensi, lalu hapus foldernya.
 
 ### Ke mana isi chat saya dikirim?
 
-Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
+Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key relay, ke server relay (api.vv666.ai) dan model AI di belakangnya; dengan key Gemini sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
 
 ### Apakah aplikasi ini mengirim pesan sendiri?
 

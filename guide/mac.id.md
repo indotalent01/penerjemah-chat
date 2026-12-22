@@ -3,6 +3,7 @@ Perlu macOS 13 ke atas dan WhatsApp untuk Mac. Apple Silicon dan Intel memakai p
 ## Siapkan layanan terjemahan (pilih satu)
 
 - **Kode aktivasi**: 10 huruf dan angka dari kami. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer.
+- **Key relay**: key yang kami kirim. Alamat dan model sudah terisi di aplikasi, cukup isi key. Jangan berikan ke orang lain.
 - **API key Gemini sendiri**: buka [aistudio.google.com/apikey](https://aistudio.google.com/apikey), masuk dengan akun Google, klik "Create API key", lalu salin. Jangan berikan ke orang lain.
 
 ## Langkah 1: Unduh dan pasang
@@ -38,6 +39,8 @@ Klik ikon di bilah menu, pilih "Pengaturan…" (atau 「设置…」).
 2. Buka "Layanan terjemahan". Punya kode? Isi di "Kode", lalu klik tombol untuk menghubungkan.
 
 ![Isi kode](mac-code-id.png)
+
+Memakai key relay dari kami? Pada "Pakai", pilih "Key relay (alamat dan model sudah terisi)", tempel key di "API key", lalu klik "Uji satu kalimat". Alamat dan model tidak perlu diubah.
 
 Memakai API key Gemini sendiri? Pada "Pakai", pilih "Gemini (Google)", tempel key di "API key", lalu klik "Uji satu kalimat".
 
@@ -86,7 +89,7 @@ Keluar dari aplikasi, lalu hapus dari Applications.
 
 ### Ke mana isi chat saya dikirim?
 
-Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
+Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key relay, ke server relay (api.vv666.ai) dan model AI di belakangnya; dengan key Gemini sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
 
 ### Apakah aplikasi ini mengirim pesan sendiri?
 
