@@ -1,0 +1,23 @@
+{
+ "version": "0.3.0",
+ "mac": {
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.0/penerjemah-chat-mac.dmg",
+  "sha256": "78668fa00c24d39a9374e7d7b8cdbda94c606ef46eea569a3883f1539269d2f0"
+ },
+ "win": {
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.0/penerjemah-chat-windows.zip",
+  "sha256": "091a05df71aae159c14d081cfe786fd0ab442f4f9c30ada901581bdbb0724906"
+ },
+ "notes": {
+  "zh": [
+   "不用自己找 Key 了：填一次我们发的验证码就能用",
+   "设置里能看到这个月用了多少次",
+   "有新版会提醒，Mac 点一下就更新"
+  ],
+  "id": [
+   "Tidak perlu key sendiri: cukup isi kode dari kami sekali",
+   "Pemakaian bulan ini terlihat di pengaturan",
+   "Ada pemberitahuan versi baru; di Mac cukup satu klik untuk memperbarui"
+  ]
+ }
+}
