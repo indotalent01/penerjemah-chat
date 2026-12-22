@@ -1,10 +1,8 @@
 Perlu macOS 13 ke atas dan WhatsApp untuk Mac. Apple Silicon dan Intel memakai paket yang sama. Sekitar 5 menit.
 
-## Siapkan layanan terjemahan (pilih satu)
+## Siapkan kode aktivasi
 
-- **Kode aktivasi**: 10 huruf dan angka dari kami. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer.
-- **Key relay**: key yang kami kirim. Alamat dan model sudah terisi di aplikasi, cukup isi key. Jangan berikan ke orang lain.
-- **API key Gemini sendiri**: buka [aistudio.google.com/apikey](https://aistudio.google.com/apikey), masuk dengan akun Google, klik "Create API key", lalu salin. Jangan berikan ke orang lain.
+Kode aktivasi terdiri dari 10 huruf dan angka dari kami. Cukup diisi sekali, tidak perlu key sendiri. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer. Belum punya? [Hubungi kami](https://macloudgo.com/translate#contact).
 
 ## Langkah 1: Unduh dan pasang
 
@@ -31,20 +29,14 @@ Tanpa izin ini, aplikasi tidak bisa membaca pesan WhatsApp.
 1. Buka Pengaturan Sistem › Privasi & Keamanan › Aksesibilitas.
 2. Aktifkan 「聊天翻译助手」.
 
-## Langkah 4: Atur bahasa dan layanan terjemahan
+## Langkah 4: Atur bahasa dan isi kode
 
 Klik ikon di bilah menu, pilih "Pengaturan…" (atau 「设置…」).
 
 1. Di "Umum" (「通用」), pada **Bahasa saya** (「我的语言」) pilih Indonesia (「印尼语」). Tampilan langsung berganti ke bahasa Indonesia.
-2. Buka "Layanan terjemahan". Punya kode? Isi di "Kode", lalu klik tombol untuk menghubungkan.
+2. Buka "Layanan terjemahan", isi kode di bagian "Aktifkan dengan kode", lalu klik "Hubungkan". Kalau muncul "Aktif", sudah beres.
 
 ![Isi kode](mac-code-id.png)
-
-Memakai key relay dari kami? Pada "Pakai", pilih "Key relay (alamat dan model sudah terisi)", tempel key di "API key", lalu klik "Uji satu kalimat". Alamat dan model tidak perlu diubah.
-
-Memakai API key Gemini sendiri? Pada "Pakai", pilih "Gemini (Google)", tempel key di "API key", lalu klik "Uji satu kalimat".
-
-![Isi API key sendiri](mac-gemini-id.png)
 
 ## Langkah 5: Mulai pakai
 
@@ -67,9 +59,17 @@ Kalau lawan bicara belum memakai Mandarin, pesan dikirim apa adanya. Klik "Terje
 
 Tidak. Tulisan Anda tetap ada di kotak pesan, dan alasannya ditampilkan.
 
-### Muncul "API key salah" atau "Kode salah"?
+### Muncul "Kode salah"?
 
-Key: salin ulang, tanpa spasi di depan atau belakang. Kode: tidak berlaku lagi setelah 3 hari atau setelah dipakai. Minta kode baru kepada kami.
+Kode tidak berlaku lagi setelah 3 hari atau setelah dipakai. Minta kode baru kepada kami.
+
+### Mau pindah komputer?
+
+Satu paket untuk satu komputer. Hubungi kami: komputer lama dilepas dulu, lalu Anda mendapat kode baru.
+
+### Muncul "Kuota bulan ini habis"?
+
+Kuota dihitung ulang setiap tanggal 1. Kalau perlu lebih cepat, hubungi kami untuk menambah. Pemakaian bisa dilihat di Pengaturan, "Layanan terjemahan".
 
 ### Panel tidak muncul?
 
@@ -77,9 +77,11 @@ Pastikan izin Aksesibilitas aktif. Kalau sudah aktif, matikan lalu nyalakan lagi
 
 ### Bagaimana cara memperbarui?
 
-Klik "Tr" di menu bar, lalu pilih keluar. Unduh paket baru, klik dua kali, seret aplikasi ke folder Applications, lalu pilih "Replace". Versi lama tidak perlu dihapus dulu.
+Kalau ada versi baru, menu "Tr" menampilkan "Versi baru, klik untuk memperbarui". Klik, lalu pilih "Perbarui sekarang". Aplikasi memasang dan terbuka lagi sendiri.
 
-Key, pengaturan, riwayat terjemahan, kamus, dan templat tersimpan di komputer ini. Semuanya tetap ada setelah diperbarui dan tidak perlu diisi ulang. Saat versi baru pertama kali dibuka, aplikasi juga membuat cadangan otomatis.
+**Dari versi 0.2.x, kali ini perlu dipasang manual**: klik "Tr" di menu bar, lalu pilih keluar. Unduh paket baru, klik dua kali, seret aplikasi ke folder Applications, lalu pilih "Replace". Versi lama tidak perlu dihapus dulu. Kalau sebelumnya memakai key sendiri, versi baru perlu diisi kode sekali.
+
+Kode, pengaturan, riwayat terjemahan, kamus, dan templat tersimpan di komputer ini dan tetap ada setelah diperbarui. Saat versi baru pertama kali dibuka, aplikasi juga membuat cadangan otomatis.
 
 Daftar singkatan dan slang Indonesia sudah tersedia di dalam aplikasi dan diperbarui otomatis lewat internet.
 
@@ -89,7 +91,7 @@ Keluar dari aplikasi, lalu hapus dari Applications.
 
 ### Ke mana isi chat saya dikirim?
 
-Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key relay, ke server relay (api.vv666.ai) dan model AI di belakangnya; dengan key Gemini sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
+Teks yang diterjemahkan dikirim ke server kami, lalu ke model AI penerjemah. Kami hanya mencatat jumlah terjemahan, pemakaian, nama komputer, dan versi aplikasi, tidak menyimpan isi pesan. Riwayat terjemahan hanya disimpan di komputer Anda.
 
 ### Apakah aplikasi ini mengirim pesan sendiri?
 

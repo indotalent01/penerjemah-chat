@@ -1,10 +1,8 @@
 Perlu Windows 10 atau 11, dan browser Chrome atau Edge. Sekitar 5 menit.
 
-## Siapkan layanan terjemahan (pilih satu)
+## Siapkan kode aktivasi
 
-- **Kode aktivasi**: 10 huruf dan angka dari kami. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer.
-- **Key relay**: key yang kami kirim. Alamat dan model sudah terisi di aplikasi, cukup isi key. Jangan berikan ke orang lain.
-- **API key Gemini sendiri**: buka [aistudio.google.com/apikey](https://aistudio.google.com/apikey), masuk dengan akun Google, klik "Create API key", lalu salin. Jangan berikan ke orang lain.
+Kode aktivasi terdiri dari 10 huruf dan angka dari kami. Cukup diisi sekali, tidak perlu key sendiri. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer. Belum punya? [Hubungi kami](https://macloudgo.com/translate#contact).
 
 ## Langkah 1: Unduh dan ekstrak
 
@@ -40,13 +38,13 @@ Kalau muncul ikon hijau 「译」 dan tombol di kanan bawahnya biru, berarti sud
 
 > Kalau muncul pesan file manifes tidak ada, foldernya salah. Pilih folder yang langsung berisi `manifest.json`.
 
-## Langkah 5: Atur bahasa dan layanan terjemahan
+## Langkah 5: Atur bahasa dan isi kode
 
 Halaman pengaturan terbuka otomatis. Kalau tidak, klik ikon puzzle di kanan atas browser, lalu "Penerjemah Chat" (atau 「聊天翻译助手」).
 
 1. **Bahasa saya**: pilih Bahasa Indonesia.
-2. **Layanan terjemahan**: isi kode 10 karakter, atau pilih "API key Gemini (Google) milik sendiri" lalu tempel key Anda. Untuk key relay dari kami, pilih "Key relay (alamat dan model sudah terisi)" dan cukup isi key.
-3. Klik "Simpan dan tes". Kalau muncul tulisan hijau "Siap dipakai", sudah beres.
+2. **Aktifkan dengan kode**: isi kode 10 karakter.
+3. Klik "Aktifkan dan tes". Kalau muncul tulisan hijau "Siap dipakai", sudah beres.
 
 ![Halaman pengaturan](win-options-id.png)
 
@@ -72,13 +70,21 @@ Kalau lawan bicara belum memakai Mandarin, pesan dikirim apa adanya. Klik "Terje
 
 Tidak. Tulisan Anda tetap ada di kotak pesan, dan alasannya ditampilkan.
 
-### Muncul "API key salah" atau "Kode salah"?
+### Muncul "Kode salah"?
 
-Key: salin ulang, tanpa spasi di depan atau belakang. Kode: tidak berlaku lagi setelah 3 hari atau setelah dipakai. Minta kode baru kepada kami.
+Kode tidak berlaku lagi setelah 3 hari atau setelah dipakai. Minta kode baru kepada kami.
+
+### Mau pindah komputer?
+
+Satu paket untuk satu komputer. Hubungi kami: komputer lama dilepas dulu, lalu Anda mendapat kode baru.
+
+### Muncul "Kuota bulan ini habis"?
+
+Kuota dihitung ulang setiap tanggal 1. Kalau perlu lebih cepat, hubungi kami untuk menambah. Pemakaian bisa dilihat di Pengaturan, "Layanan terjemahan".
 
 ### Sudah terpasang tapi tidak ada reaksi?
 
-Tekan F5 di WhatsApp Web. Kalau belum bisa, buka pengaturan, klik "Simpan dan tes", dan baca pesannya.
+Tekan F5 di WhatsApp Web. Kalau belum bisa, buka pengaturan, klik "Aktifkan dan tes", dan baca pesannya.
 
 ### Browser meminta menonaktifkan ekstensi mode developer?
 
@@ -86,9 +92,11 @@ Tutup saja pesannya. Jangan klik "Nonaktifkan".
 
 ### Bagaimana cara memperbarui?
 
-Unduh paket baru, ekstrak, lalu timpa isi folder lama. Buka halaman ekstensi, klik panah melingkar di kartu ekstensi, lalu muat ulang WhatsApp Web.
+Kalau ada versi baru, ikon di kanan atas browser diberi tanda NEW. Buka pengaturan dan ikuti tiga langkahnya: unduh, ekstrak dan timpa folder lama, lalu klik "Sudah ditimpa, muat ulang". Setelah itu muat ulang WhatsApp Web.
 
-**Jangan klik "Hapus"**: menghapus ekstensi juga menghapus key dan riwayat terjemahan. Jika hanya menimpa file, key, pengaturan, dan riwayat tetap ada. Pengecualian hanya untuk pembaruan dari versi 0.2.1: kode atau key perlu diisi sekali lagi. Pembaruan berikutnya tidak perlu.
+**Khusus pembaruan dari 0.2.x kali ini**: setelah mengunduh dan menimpa folder, buka halaman ekstensi dan klik panah melingkar di kartu ekstensi. Jika sebelumnya memakai 0.2.1 atau key sendiri, isi kode sekali.
+
+**Jangan klik "Hapus"**: menghapus ekstensi juga menghapus aktivasi dan riwayat terjemahan. Jika hanya menimpa file, semuanya tetap ada.
 
 Daftar singkatan dan slang Indonesia sudah tersedia di dalam ekstensi dan diperbarui otomatis lewat internet.
 
@@ -98,7 +106,7 @@ Klik "Hapus" di halaman ekstensi, lalu hapus foldernya.
 
 ### Ke mana isi chat saya dikirim?
 
-Teks yang diterjemahkan dikirim ke layanan yang Anda pilih: dengan kode aktivasi, melalui server kami dan model AI penerjemah (kami hanya mencatat jumlah terjemahan, pemakaian, dan nama komputer, tidak menyimpan isi pesan); dengan key relay, ke server relay (api.vv666.ai) dan model AI di belakangnya; dengan key Gemini sendiri, langsung ke Google. Pada kuota gratis Google, isinya mungkin dipakai Google untuk meningkatkan produknya. Riwayat terjemahan dan key hanya disimpan di komputer Anda.
+Teks yang diterjemahkan dikirim ke server kami, lalu ke model AI penerjemah. Kami hanya mencatat jumlah terjemahan, pemakaian, nama komputer, dan versi aplikasi, tidak menyimpan isi pesan. Riwayat terjemahan hanya disimpan di komputer Anda.
 
 ### Apakah aplikasi ini mengirim pesan sendiri?
 
