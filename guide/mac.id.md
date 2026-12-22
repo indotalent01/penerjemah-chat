@@ -74,7 +74,11 @@ Pastikan izin Aksesibilitas aktif. Kalau sudah aktif, matikan lalu nyalakan lagi
 
 ### Bagaimana cara memperbarui?
 
-Keluar dari aplikasi, tarik versi baru ke Applications, pilih "Ganti".
+Klik "Tr" di menu bar, lalu pilih keluar. Unduh paket baru, klik dua kali, seret aplikasi ke folder Applications, lalu pilih "Replace". Versi lama tidak perlu dihapus dulu.
+
+Key, pengaturan, riwayat terjemahan, kamus, dan templat tersimpan di komputer ini. Semuanya tetap ada setelah diperbarui dan tidak perlu diisi ulang. Saat versi baru pertama kali dibuka, aplikasi juga membuat cadangan otomatis.
+
+Daftar singkatan dan slang Indonesia sudah tersedia di dalam aplikasi dan diperbarui otomatis lewat internet.
 
 ### Bagaimana cara menghapus?
 

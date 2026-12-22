@@ -85,7 +85,11 @@ Tutup saja pesannya. Jangan klik "Nonaktifkan".
 
 ### Bagaimana cara memperbarui?
 
-Unduh paket baru, timpa isi folder lama, klik panah melingkar di halaman ekstensi, lalu muat ulang WhatsApp.
+Unduh paket baru, ekstrak, lalu timpa isi folder lama. Buka halaman ekstensi, klik panah melingkar di kartu ekstensi, lalu muat ulang WhatsApp Web.
+
+**Jangan klik "Hapus"**: menghapus ekstensi juga menghapus key dan riwayat terjemahan. Jika hanya menimpa file, key, pengaturan, dan riwayat tetap ada. Pengecualian hanya untuk pembaruan dari 0.2.1 ke 0.2.2: kode atau key perlu diisi sekali lagi. Pembaruan berikutnya tidak perlu.
+
+Daftar singkatan dan slang Indonesia sudah tersedia di dalam ekstensi dan diperbarui otomatis lewat internet.
 
 ### Bagaimana cara menghapus?
 
