@@ -1,23 +1,29 @@
 {
- "version": "0.3.1",
+ "version": "0.4.0",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.1/penerjemah-chat-mac.dmg",
-  "sha256": "2bbfc4984fb345ac8069633fa9cd6a5e799a87da6fa7dcab9e3ff20ba0c3d003"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.0/penerjemah-chat-mac.dmg",
+  "sha256": "c87aadfb73495c79b91fcde4163a503b65fd573dd4e8951d575020fb893f8bdc"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.1/penerjemah-chat-windows.zip",
-  "sha256": "4c20665e1c5d34df56fe22d5a394722e969c0acda60f39b740060f4fa19680c5"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.0/penerjemah-chat-windows.zip",
+  "sha256": "7ae2f8b88011ae6ea28127743a01f0e4934f8b99d94386d1b008e6b20e139b6e"
  },
  "notes": {
   "zh": [
-   "Windows：WhatsApp 网页版改版后不显示翻译，修好了",
-   "更新后验证码、设置和翻译记录都保留，不用重填",
-   "Mac 版这次没有变化"
+   "17 种语言互译：俄语、英语、阿拉伯语、西班牙语等，对方说什么自动认",
+   "Chrome 插件（Windows、Mac 都能用）加了“总结”按钮：等我们的后台上线后就能用，不用再更新插件",
+   "Chrome 插件换了新界面",
+   "换了新图标：蓝底的多国文字",
+   "更新后验证码、设置和翻译记录都保留",
+   "Mac 软件：WhatsApp 窗口跨两块屏时，侧栏不再盖住聊天"
   ],
   "id": [
-   "Windows: terjemahan tampil lagi setelah WhatsApp Web berubah",
-   "Kode, pengaturan, dan riwayat tetap ada setelah diperbarui",
-   "Versi Mac tidak berubah"
+   "Terjemahan antar 17 bahasa: Rusia, Inggris, Arab, Spanyol, dan lainnya, dikenali otomatis",
+   "Ekstensi Chrome (Windows dan Mac): tombol \"Ringkas\" bisa dipakai setelah server kami diperbarui",
+   "Tampilan baru untuk ekstensi Chrome",
+   "Ikon baru: huruf berbagai bahasa di latar biru",
+   "Kode, pengaturan, dan riwayat tetap ada",
+   "Aplikasi Mac: panel samping tidak lagi menutupi chat di dua layar"
   ]
  }
 }
