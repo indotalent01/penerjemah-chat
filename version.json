@@ -1,23 +1,23 @@
 {
- "version": "0.3.0",
+ "version": "0.3.1",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.0/penerjemah-chat-mac.dmg",
-  "sha256": "78668fa00c24d39a9374e7d7b8cdbda94c606ef46eea569a3883f1539269d2f0"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.1/penerjemah-chat-mac.dmg",
+  "sha256": "2bbfc4984fb345ac8069633fa9cd6a5e799a87da6fa7dcab9e3ff20ba0c3d003"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.0/penerjemah-chat-windows.zip",
-  "sha256": "091a05df71aae159c14d081cfe786fd0ab442f4f9c30ada901581bdbb0724906"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.3.1/penerjemah-chat-windows.zip",
+  "sha256": "4c20665e1c5d34df56fe22d5a394722e969c0acda60f39b740060f4fa19680c5"
  },
  "notes": {
   "zh": [
-   "不用自己找 Key 了：填一次我们发的验证码就能用",
-   "设置里能看到这个月用了多少次",
-   "有新版会提醒，Mac 点一下就更新"
+   "Windows：WhatsApp 网页版改版后不显示翻译，修好了",
+   "更新后验证码、设置和翻译记录都保留，不用重填",
+   "Mac 版这次没有变化"
   ],
   "id": [
-   "Tidak perlu key sendiri: cukup isi kode dari kami sekali",
-   "Pemakaian bulan ini terlihat di pengaturan",
-   "Ada pemberitahuan versi baru; di Mac cukup satu klik untuk memperbarui"
+   "Windows: terjemahan tampil lagi setelah WhatsApp Web berubah",
+   "Kode, pengaturan, dan riwayat tetap ada setelah diperbarui",
+   "Versi Mac tidak berubah"
   ]
  }
 }
