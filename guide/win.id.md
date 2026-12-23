@@ -94,6 +94,8 @@ Tutup saja pesannya. Jangan klik "Nonaktifkan".
 
 Kalau ada versi baru, ikon di kanan atas browser diberi tanda NEW. Buka pengaturan dan ikuti tiga langkahnya: unduh, ekstrak dan timpa folder lama, lalu klik "Sudah ditimpa, muat ulang". Setelah itu muat ulang WhatsApp Web.
 
+Masih versi lama? Biasanya file baru diekstrak ke folder lain. Di halaman ekstensi, klik "Load unpacked" dan pilih folder yang baru. Kode tidak perlu diisi lagi.
+
 **Khusus pembaruan dari 0.2.x kali ini**: setelah mengunduh dan menimpa folder, buka halaman ekstensi dan klik panah melingkar di kartu ekstensi. Jika sebelumnya memakai 0.2.1 atau key sendiri, isi kode sekali.
 
 **Jangan klik "Hapus"**: menghapus ekstensi juga menghapus aktivasi dan riwayat terjemahan. Jika hanya menimpa file, semuanya tetap ada.
