@@ -1,48 +1,44 @@
-Perlu macOS 13 ke atas dan WhatsApp untuk Mac. Apple Silicon dan Intel memakai paket yang sama. Sekitar 5 menit.
+Panduan ini untuk aplikasi Mac (Mandarin ⇄ Indonesia). Perlu bahasa lain, atau biasa memakai WhatsApp Web? Pasang [ekstensi Chrome](https://macloudgo.com/translate#win), bisa juga di Mac.
 
-## Siapkan kode aktivasi
+Perlu macOS 13 ke atas dan WhatsApp untuk Mac. Apple Silicon dan Intel memakai paket yang sama. Ikuti gambarnya, sekitar 5 menit.
 
-Kode aktivasi terdiri dari 10 huruf dan angka dari kami. Cukup diisi sekali, tidak perlu key sendiri. Berlaku 3 hari, sekali pakai, satu kode untuk satu komputer. Belum punya? [Hubungi kami](https://macloudgo.com/translate#contact).
+Siapkan kode 10 karakter dari kami. Belum punya? [Hubungi kami](https://macloudgo.com/translate#contact).
+
+Macet di tengah jalan? Lihat "Kalau gagal dipasang" di bagian paling bawah halaman ini.
 
 ## Langkah 1: Unduh dan pasang
 
-1. Unduh paket Mac, lalu klik dua kali.
-2. Tarik 「聊天翻译助手」 ke folder 「应用程序」 (Applications) di sebelahnya.
+Unduh paket Mac, klik dua kali, lalu tarik 「聊天翻译助手」 ke folder 「应用程序」 (Applications) di sebelahnya.
 
-## Langkah 2: Membuka pertama kali
+![Tarik ke Applications](mac-drag-id.png)
 
-Aplikasi ini belum memiliki sertifikasi developer dari Apple, jadi macOS menahannya saat pertama dibuka. Cukup lakukan ini sekali:
+## Langkah 2: Buka pertama kali
 
-1. Di folder Applications, klik dua kali 「聊天翻译助手」. Saat muncul peringatan, klik "Selesai". **Jangan klik "Pindahkan ke Tong Sampah".**
-2. Buka Pengaturan Sistem › Privasi & Keamanan, gulir ke bagian Keamanan di paling bawah.
-3. Di samping tulisan bahwa 「聊天翻译助手」 diblokir, klik "Tetap Buka".
-4. Klik "Tetap Buka" sekali lagi, lalu masukkan kata sandi Mac atau sidik jari.
+Klik dua kali aplikasinya di folder Applications, klik "Selesai" saat muncul peringatan (**jangan "Pindahkan ke Tong Sampah"**), lalu buka Pengaturan Sistem › Privasi & Keamanan, klik "Tetap Buka" di paling bawah, dan masukkan kata sandi Mac.
 
-Setelah terbuka, muncul ikon "Tr" atau 「译」 di bilah menu paling atas.
+> Aplikasi ini belum memiliki sertifikasi developer dari Apple, jadi macOS menahannya. Cukup dilakukan sekali.
 
-> Tombol "Tetap Buka" tidak ada? Ulangi langkah 1. Tombol itu hanya muncul selama satu jam setelah aplikasi ditahan.
+![Klik Tetap Buka](mac-open-id.png)
 
 ## Langkah 3: Beri izin Aksesibilitas
 
-Tanpa izin ini, aplikasi tidak bisa membaca pesan WhatsApp.
+Buka Pengaturan Sistem › Privasi & Keamanan › Aksesibilitas, lalu aktifkan 「聊天翻译助手」. Tanpa izin ini, aplikasi tidak bisa membaca pesan WhatsApp.
 
-1. Buka Pengaturan Sistem › Privasi & Keamanan › Aksesibilitas.
-2. Aktifkan 「聊天翻译助手」.
+![Aktifkan Aksesibilitas](mac-access-id.png)
 
-## Langkah 4: Atur bahasa dan isi kode
+## Langkah 4: Isi kode
 
-Klik ikon di bilah menu, pilih "Pengaturan…" (atau 「设置…」).
-
-1. Di "Umum" (「通用」), pada **Bahasa saya** (「我的语言」) pilih Indonesia (「印尼语」). Tampilan langsung berganti ke bahasa Indonesia.
-2. Buka "Layanan terjemahan", isi kode di bagian "Aktifkan dengan kode", lalu klik "Hubungkan". Kalau muncul "Aktif", sudah beres.
+Klik ikon "Tr" atau 「译」 di bilah menu paling atas, pilih "Pengaturan…" (「设置…」), pilih Indonesia (「印尼语」) di "Umum" (「通用」), lalu isi kode 10 karakter di "Layanan terjemahan" dan klik "Hubungkan" sampai muncul "Aktif".
 
 ![Isi kode](mac-code-id.png)
 
-## Langkah 5: Mulai pakai
+## Langkah 5: Buka WhatsApp
 
 Buka WhatsApp untuk Mac, lalu buka sebuah chat. Panel terjemahan muncul di sebelah kanan.
 
 ![Panel terjemahan](mac-chat-id.png)
+
+## Cara memakai
 
 - **Membaca**: terjemahan tampil di panel.
 - **Mengirim**: tulis bahasa Indonesia di kotak pesan WhatsApp, tekan Enter, yang terkirim bahasa Mandarin.
@@ -59,21 +55,13 @@ Kalau lawan bicara belum memakai Mandarin, pesan dikirim apa adanya. Klik "Terje
 
 Tidak. Tulisan Anda tetap ada di kotak pesan, dan alasannya ditampilkan.
 
-### Muncul "Kode salah"?
-
-Kode tidak berlaku lagi setelah 3 hari atau setelah dipakai. Minta kode baru kepada kami.
-
 ### Mau pindah komputer?
 
-Satu paket untuk satu komputer. Hubungi kami: komputer lama dilepas dulu, lalu Anda mendapat kode baru.
+Hubungi kami: komputer lama dilepas dulu, lalu kode diisi di komputer baru.
 
 ### Muncul "Kuota bulan ini habis"?
 
 Kuota dihitung ulang setiap tanggal 1. Kalau perlu lebih cepat, hubungi kami untuk menambah. Pemakaian bisa dilihat di Pengaturan, "Layanan terjemahan".
-
-### Panel tidak muncul?
-
-Pastikan izin Aksesibilitas aktif. Kalau sudah aktif, matikan lalu nyalakan lagi, kemudian buka ulang aplikasinya.
 
 ### Bagaimana cara memperbarui?
 
@@ -91,10 +79,28 @@ Keluar dari aplikasi, lalu hapus dari Applications.
 
 ### Ke mana isi chat saya dikirim?
 
-Teks yang diterjemahkan dikirim ke server kami, lalu ke model AI penerjemah. Kami hanya mencatat jumlah terjemahan, pemakaian, nama komputer, dan versi aplikasi, tidak menyimpan isi pesan. Riwayat terjemahan hanya disimpan di komputer Anda.
+Teks yang diterjemahkan dikirim ke server kami, lalu ke model AI penerjemah. Saat Anda klik "Ringkas", pesan terbaru di chat itu beserta terjemahan dan nama lawan bicara juga dikirim dengan cara yang sama; kalau tidak diklik, tidak dikirim. Kami hanya mencatat jumlah terjemahan, pemakaian, nama komputer, dan versi aplikasi, tidak menyimpan isi pesan. Riwayat terjemahan hanya disimpan di komputer Anda.
 
 ### Apakah aplikasi ini mengirim pesan sendiri?
 
 Tidak. Pesan hanya terkirim saat Anda menekan Enter atau klik kirim.
+
+## Kalau gagal dipasang
+
+### Tombol "Tetap Buka" tidak ada?
+
+Klik dua kali aplikasinya sekali lagi. Tombol itu hanya muncul selama satu jam setelah aplikasi ditahan.
+
+### Muncul "Kode salah"?
+
+Periksa lagi tulisannya: kode tidak memakai huruf I dan O, juga tidak memakai angka 0 dan 1. Kalau sudah benar, masa berlakunya habis atau jumlah komputernya sudah penuh. Minta kode baru kepada kami.
+
+### Panel tidak muncul?
+
+Pastikan izin Aksesibilitas aktif. Kalau sudah aktif, matikan lalu nyalakan lagi, kemudian buka ulang aplikasinya.
+
+### Muncul pesan bahwa aplikasi sedang digunakan?
+
+Versi lama masih terbuka. Klik ikon di bilah menu, pilih keluar, tarik sekali lagi, lalu pilih "Replace" (Ganti).
 
 Aplikasi ini bukan produk resmi WhatsApp.
