@@ -2,6 +2,8 @@ Works on Windows and Mac, in Chrome or Edge. Follow the pictures; it takes about
 
 Have the 10-character code we sent you ready. No code yet? [Contact us](https://macloudgo.com/translate#contact).
 
+The extension's own buttons are in Chinese or Indonesian. This guide shows the Indonesian ones.
+
 Stuck? See "If it does not install" at the bottom of this page.
 
 ## Step 1: Download and extract
@@ -47,15 +49,15 @@ Click the `penerjemah-chat-windows` folder, then "Select Folder" ("Select" on a 
 
 ## Step 6: Enter your code
 
-The settings page opens by itself: choose your language, enter the 10-character code and click "Activate". A green "Ready" means it worked.
+The settings page opens by itself: choose your language, enter the 10-character code and click "Aktifkan" (Activate). A green "Siap dipakai" (Ready) means it worked.
 
-![Settings page](win-options-en.png)
+![Settings page](win-options-id.png)
 
 ## Step 7: Open WhatsApp Web
 
 Open [web.whatsapp.com](https://web.whatsapp.com), scan the QR code with your phone (if it was already open, refresh it: F5 on Windows, ⌘R on a Mac) and open a chat. Translations appear under the messages.
 
-![In a chat](win-chat-en.png)
+![In a chat](win-chat-id.png)
 
 ## How to use it
 

@@ -4,6 +4,8 @@ You need macOS 13 or later and WhatsApp for Mac. Apple silicon and Intel use the
 
 Have the 10-character code we sent you ready. No code yet? [Contact us](https://macloudgo.com/translate#contact).
 
+The app's own buttons are in Chinese or Indonesian. This guide shows the Indonesian ones.
+
 Stuck? See "If it does not install" at the bottom of this page.
 
 ## Step 1: Download and install
@@ -28,15 +30,15 @@ Go to System Settings › Privacy & Security › Accessibility and turn on 「�
 
 ## Step 4: Enter your code
 
-Click the app icon in the menu bar, choose "Settings…", pick your language under "General", then enter the 10-character code under "Translation service" and click "Connect".
+Click the app icon in the menu bar, choose "Pengaturan…" (「设置…」, Settings), pick Indonesia (「印尼语」) under "Umum" (「通用」), then enter the 10-character code under "Layanan terjemahan" (Translation service) and click "Hubungkan" (Connect). "Aktif" means it worked.
 
-![Enter your code](mac-code-en.png)
+![Enter your code](mac-code-id.png)
 
 ## Step 5: Open WhatsApp
 
 Open WhatsApp for Mac and open a chat. The translation panel appears on the right.
 
-![Translation panel](mac-chat-en.png)
+![Translation panel](mac-chat-id.png)
 
 ## How to use it
 
