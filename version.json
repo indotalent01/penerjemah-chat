@@ -1,29 +1,25 @@
 {
- "version": "0.4.0",
+ "version": "0.4.2",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.0/penerjemah-chat-mac.dmg",
-  "sha256": "c87aadfb73495c79b91fcde4163a503b65fd573dd4e8951d575020fb893f8bdc"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.2/penerjemah-chat-mac.dmg",
+  "sha256": "dd5bbb392bef144210bf0ead50bf93c6ee4c1001f0da7c7b9cca849442e3fe3c"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.0/penerjemah-chat-windows.zip",
-  "sha256": "7ae2f8b88011ae6ea28127743a01f0e4934f8b99d94386d1b008e6b20e139b6e"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.4.2/penerjemah-chat-windows.zip",
+  "sha256": "0146d70f51bb5d090d266b6f88c0629d351bb692b2c9385c6e4bd31e01a87a29"
  },
  "notes": {
   "zh": [
-   "17 种语言互译：俄语、英语、阿拉伯语、西班牙语等，对方说什么自动认",
-   "Chrome 插件（Windows、Mac 都能用）加了“总结”按钮：等我们的后台上线后就能用，不用再更新插件",
-   "Chrome 插件换了新界面",
-   "换了新图标：蓝底的多国文字",
-   "更新后验证码、设置和翻译记录都保留",
-   "Mac 软件：WhatsApp 窗口跨两块屏时，侧栏不再盖住聊天"
+   "Chrome 插件：翻过的句子都存在这台电脑上，最多 5 万句（以前 4000 句）",
+   "切换聊天、刷新网页、重开浏览器：翻过的直接显示，不再重翻",
+   "加上使用规则和免责声明：不能用来诈骗或做别的违法犯罪的事",
+   "更新后验证码、设置和以前的翻译记录都保留"
   ],
   "id": [
-   "Terjemahan antar 17 bahasa: Rusia, Inggris, Arab, Spanyol, dan lainnya, dikenali otomatis",
-   "Ekstensi Chrome (Windows dan Mac): tombol \"Ringkas\" bisa dipakai setelah server kami diperbarui",
-   "Tampilan baru untuk ekstensi Chrome",
-   "Ikon baru: huruf berbagai bahasa di latar biru",
-   "Kode, pengaturan, dan riwayat tetap ada",
-   "Aplikasi Mac: panel samping tidak lagi menutupi chat di dua layar"
+   "Ekstensi Chrome: terjemahan disimpan di komputer ini, sampai 50.000 kalimat (dulu 4.000)",
+   "Ganti chat, muat ulang halaman, atau buka lagi browser: yang sudah diterjemahkan langsung tampil",
+   "Ditambahkan aturan pemakaian dan penafian: dilarang dipakai untuk penipuan atau tindakan melanggar hukum lain",
+   "Kode, pengaturan, dan riwayat lama tetap ada"
   ]
  }
 }
