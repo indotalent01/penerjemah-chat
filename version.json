@@ -1,20 +1,24 @@
 {
- "version": "0.5.1",
+ "version": "0.6.0",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.1/penerjemah-chat-mac.dmg",
-  "sha256": "28cd62832befd5642b9f332087dfc8e3a2b753f43c19182a2f27a6df8a037cc0"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.0/penerjemah-chat-mac.dmg",
+  "sha256": "a60c164b5b2d63956cced4215387539f838f9fac6f14f13d37b2cd7799c89446"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.1/penerjemah-chat-windows.zip",
-  "sha256": "9d207e69b2f32fb7e82af4cd07b5eed76d380759b0292899950fa125e9cfee8c"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.0/penerjemah-chat-windows.zip",
+  "sha256": "10766df7a9f09c40f90468114801f6b668895eaad63ef5927c43402b9e485bf0"
  },
  "notes": {
   "zh": [
-   "常用的印尼语俚语和缩写，每次翻译、总结、想回复都一起带给 AI",
+   "翻译会记得前面聊了什么：“那个”“它”指什么，AI 看得懂了，发出去的话也一样",
+   "聊满 20 轮，前面的自动压缩成摘要，接着带上，不会断",
+   "总结和想回复也带上以前聊过的内容；这些只存在您的电脑上",
    "更新后验证码、设置、客户资料和翻译记录都保留"
   ],
   "id": [
-   "Singkatan dan slang umum kini selalu disertakan saat menerjemahkan, meringkas, dan menyarankan balasan",
+   "Terjemahan kini mengingat obrolan sebelumnya, jadi kata seperti \"yang itu\" bisa dipahami, juga untuk pesan Anda",
+   "Setelah 20 putaran, obrolan lama otomatis dipadatkan jadi ringkasan dan tetap disertakan",
+   "Ringkasan dan saran balasan ikut memakai obrolan lama; semuanya hanya disimpan di komputer Anda",
    "Kode, pengaturan, data pelanggan, dan riwayat tetap ada"
   ]
  }
