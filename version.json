@@ -1,25 +1,21 @@
 {
- "version": "0.5.0",
+ "version": "0.5.1",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.0/penerjemah-chat-mac.dmg",
-  "sha256": "3482331195db60420e1258375ada4af4e06f780dab2755ac6733be9544320e32"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.1/penerjemah-chat-mac.dmg",
+  "sha256": "28cd62832befd5642b9f332087dfc8e3a2b753f43c19182a2f27a6df8a037cc0"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.0/penerjemah-chat-windows.zip",
-  "sha256": "ad5c38e32f37125494e563f652b64b28e5ed6b18c6cf62e18c7c8f039472fe5e"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.5.1/penerjemah-chat-windows.zip",
+  "sha256": "9d207e69b2f32fb7e82af4cd07b5eed76d380759b0292899950fa125e9cfee8c"
  },
  "notes": {
   "zh": [
-   "新的“我的汇总”侧边栏：点总结，就看到这位客户的意愿、下一步、待办、跟进日期、金额和备注",
-   "所有客户能按地区和意愿筛选，能置顶、导出表格；翻译过的消息能搜索",
-   "地区和意愿由 AI 判断，你改过的它不会再动；这些都只存在这台电脑上",
-   "更新后验证码、设置和以前的翻译记录都保留"
+   "常用的印尼语俚语和缩写，每次翻译、总结、想回复都一起带给 AI",
+   "更新后验证码、设置、客户资料和翻译记录都保留"
   ],
   "id": [
-   "Panel baru \"Ringkasan saya\": klik Ringkas untuk melihat minat pelanggan, langkah berikutnya, tugas, dan catatan",
-   "Pelanggan bisa disaring menurut wilayah dan minat, disematkan, dan diekspor; pesan terjemahan bisa dicari",
-   "Wilayah dan minat diperkirakan AI, yang sudah Anda ubah tidak ditimpa; hanya disimpan di komputer ini",
-   "Kode, pengaturan, dan riwayat lama tetap ada"
+   "Singkatan dan slang umum kini selalu disertakan saat menerjemahkan, meringkas, dan menyarankan balasan",
+   "Kode, pengaturan, data pelanggan, dan riwayat tetap ada"
   ]
  }
 }
