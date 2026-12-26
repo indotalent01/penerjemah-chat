@@ -1,25 +1,23 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.0/penerjemah-chat-mac.dmg",
-  "sha256": "a60c164b5b2d63956cced4215387539f838f9fac6f14f13d37b2cd7799c89446"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.1/penerjemah-chat-mac.dmg",
+  "sha256": "2739e3da2055ab533c4343df1a4e647beb996ac91e6c55282547f99cc9da1e19"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.0/penerjemah-chat-windows.zip",
-  "sha256": "10766df7a9f09c40f90468114801f6b668895eaad63ef5927c43402b9e485bf0"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.1/penerjemah-chat-windows.zip",
+  "sha256": "1256eb5deb82a0a6f36511a74b89e199b4f64b27ab9c9e4d6d9af38c905740e9"
  },
  "notes": {
   "zh": [
-   "翻译会记得前面聊了什么：“那个”“它”指什么，AI 看得懂了，发出去的话也一样",
-   "聊满 20 轮，前面的自动压缩成摘要，接着带上，不会断",
-   "总结和想回复也带上以前聊过的内容；这些只存在您的电脑上",
-   "更新后验证码、设置、客户资料和翻译记录都保留"
+   "Mac 软件：以后自动更新。后台下载好，等您离开电脑 5 分钟再换上，不用自己点",
+   "Mac 软件：新版万一打不开，会自动换回原来的版本",
+   "Chrome 插件：这一版没有变化，可以不更新"
   ],
   "id": [
-   "Terjemahan kini mengingat obrolan sebelumnya, jadi kata seperti \"yang itu\" bisa dipahami, juga untuk pesan Anda",
-   "Setelah 20 putaran, obrolan lama otomatis dipadatkan jadi ringkasan dan tetap disertakan",
-   "Ringkasan dan saran balasan ikut memakai obrolan lama; semuanya hanya disimpan di komputer Anda",
-   "Kode, pengaturan, data pelanggan, dan riwayat tetap ada"
+   "Aplikasi Mac: pembaruan otomatis. Diunduh di latar belakang, dipasang setelah komputer tidak dipakai 5 menit",
+   "Aplikasi Mac: jika versi baru gagal dibuka, versi sebelumnya dikembalikan otomatis",
+   "Ekstensi Chrome: tidak ada perubahan di versi ini, tidak wajib diperbarui"
   ]
  }
 }
