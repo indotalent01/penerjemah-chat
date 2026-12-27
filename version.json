@@ -1,23 +1,21 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.1/penerjemah-chat-mac.dmg",
-  "sha256": "2739e3da2055ab533c4343df1a4e647beb996ac91e6c55282547f99cc9da1e19"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.2/penerjemah-chat-mac.dmg",
+  "sha256": "84da7be8eb1b59b61b3caffad99ab4b3cc1a1c9977d82ab26b9ee2bc92a0b128"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.1/penerjemah-chat-windows.zip",
-  "sha256": "1256eb5deb82a0a6f36511a74b89e199b4f64b27ab9c9e4d6d9af38c905740e9"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.2/penerjemah-chat-windows.zip",
+  "sha256": "26df8cea998abecfca1b7fcfc578658104a447ea0e564c74f7ed01185527d983"
  },
  "notes": {
   "zh": [
-   "Mac 软件：以后自动更新。后台下载好，等您离开电脑 5 分钟再换上，不用自己点",
-   "Mac 软件：新版万一打不开，会自动换回原来的版本",
-   "Chrome 插件：这一版没有变化，可以不更新"
+   "Chrome 插件：一屏新消息合成一次翻（最多 12 句），更省额度，前后说法也更一致",
+   "Mac 软件：这一版没有变化"
   ],
   "id": [
-   "Aplikasi Mac: pembaruan otomatis. Diunduh di latar belakang, dipasang setelah komputer tidak dipakai 5 menit",
-   "Aplikasi Mac: jika versi baru gagal dibuka, versi sebelumnya dikembalikan otomatis",
-   "Ekstensi Chrome: tidak ada perubahan di versi ini, tidak wajib diperbarui"
+   "Ekstensi Chrome: hingga 12 pesan baru diterjemahkan sekaligus, lebih hemat kuota dan istilah lebih konsisten",
+   "Aplikasi Mac: tidak ada perubahan di versi ini"
   ]
  }
 }
