@@ -1,21 +1,23 @@
 {
- "version": "0.6.2",
+ "version": "0.7.0",
  "mac": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.2/penerjemah-chat-mac.dmg",
-  "sha256": "84da7be8eb1b59b61b3caffad99ab4b3cc1a1c9977d82ab26b9ee2bc92a0b128"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.7.0/penerjemah-chat-mac.dmg",
+  "sha256": "1b2853830bdb44105e99813df7579d9c9a1ac7f451a2099c915283cd2a6937a3"
  },
  "win": {
-  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.6.2/penerjemah-chat-windows.zip",
-  "sha256": "26df8cea998abecfca1b7fcfc578658104a447ea0e564c74f7ed01185527d983"
+  "url": "https://github.com/indotalent01/penerjemah-chat/releases/download/v0.7.0/penerjemah-chat-windows.zip",
+  "sha256": "b9eb46fca3d5d47d652d2382d8bbfad7e4b466d21c61000a835a9d2d4f1600ca"
  },
  "notes": {
   "zh": [
-   "Chrome 插件：一屏新消息合成一次翻（最多 12 句），更省额度，前后说法也更一致",
-   "Mac 软件：这一版没有变化"
+   "Chrome 插件：能翻译图片了。鼠标移到聊天里的图片上，点“翻译”，译文显示在图片下面",
+   "Chrome 插件：侧边栏多了“翻译”页，贴图片、贴文字都能翻",
+   "Mac 软件：这一版没有变化。截图翻译照旧按 ⌥⌘I"
   ],
   "id": [
-   "Ekstensi Chrome: hingga 12 pesan baru diterjemahkan sekaligus, lebih hemat kuota dan istilah lebih konsisten",
-   "Aplikasi Mac: tidak ada perubahan di versi ini"
+   "Ekstensi Chrome: bisa menerjemahkan gambar. Arahkan kursor ke gambar di chat, lalu klik \"Terjemahkan\"",
+   "Ekstensi Chrome: tab \"Terjemah\" baru di panel samping untuk gambar dan teks",
+   "Aplikasi Mac: tidak ada perubahan. Terjemahan tangkapan layar tetap dengan ⌥⌘I"
   ]
  }
 }
